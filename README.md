@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm Devansh Patidar
 
-<!--
-**devansh2005-alt/devansh2005-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year B.Tech Computer Engineering student  
+💻 Python Developer | AI & Automation Enthusiast  
 
-Here are some ideas to get you started:
+## 🔧 Technical Skills
+- Python, REST APIs
+- Speech Recognition, Text-to-Speech (pyttsx3)
+- Automation & Scripting
+- Django (currently learning)
+- HTML, CSS
+- AWS Academy – Machine Learning Foundations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- **Jarvis 2.0** – Voice-Controlled AI Assistant (Python)
+- **Jarvis** – Python Virtual Assistant
+- **Instagram Clone** – Web project (HTML/CSS)
+
+## 🎯 Career Objective
+Looking for entry-level **Python Developer / AI & Automation roles** where I can apply my skills and grow as a software engineer.
+
+📫 **Contact:** patidardevansh44@gmail.com
